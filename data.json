@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-11-23 12:51 KST",
-  "today": "2026-11-23",
+  "generated_at": "2026-11-24 15:59 KST",
+  "today": "2026-11-24",
   "new_days": 3,
-  "total": 83,
+  "total": 80,
   "new_count": 3,
-  "closed_count": 19,
+  "closed_count": 15,
   "sources": [
    {
     "code": "kvic",
@@ -34,7 +34,7 @@
    {
     "code": "kfcc",
     "name": "새마을금고중앙회",
-    "count": 2,
+    "count": 0,
     "ok": true,
     "error": "",
     "carried": 0
@@ -91,6 +91,45 @@
  },
  "items": [
   {
+   "source": "kgrowth",
+   "id": "1141",
+   "title": "【제출서식】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 선정 제출서류 및 서식 (수정게시)",
+   "date": "2026-11-24",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1141&str_type=1&tab=1",
+   "first_seen": "2026-11-24",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국성장금융"
+  },
+  {
+   "source": "kvca",
+   "id": "949",
+   "title": "2026년 하반기(1차) 엔에이치 상생 성장 벤처모펀드 출자사업 공고",
+   "date": "2026-11-24",
+   "deadline": "2026-12-04",
+   "org": "NH벤처투자",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=949",
+   "first_seen": "2026-11-24",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "벤처캐피탈협회"
+  },
+  {
+   "source": "kgrowth",
+   "id": "1140",
+   "title": "【 제출서식】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 선정 제출서류 및 서식",
+   "date": "2026-11-23",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1140&str_type=1&tab=1",
+   "first_seen": "2026-11-24",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국성장금융"
+  },
+  {
    "source": "kvic",
    "id": "5242",
    "title": "상생협력 모펀드 출자사업 계획 공고",
@@ -99,7 +138,7 @@
    "org": "",
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5242",
    "first_seen": "2026-11-21",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "한국벤처투자(모태펀드)"
   },
@@ -112,7 +151,7 @@
    "org": "",
    "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1138&str_type=1&tab=1",
    "first_seen": "2026-11-21",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "한국성장금융"
   },
@@ -125,7 +164,7 @@
    "org": "IBK자산운용",
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=948",
    "first_seen": "2026-11-20",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "벤처캐피탈협회"
   },
@@ -234,17 +273,17 @@
    "source_name": "한국성장금융"
   },
   {
-   "source": "kgrowth",
-   "id": "1134",
-   "title": "【선정공고】(재공고)「성장사다리펀드2」 2026년(3차년도) 위탁운용사 선정계획 공고",
+   "source": "kvca",
+   "id": "944",
+   "title": "(재공고)「성장사다리펀드2」 2026년(3차년도) 위탁운용사 선정계획 공고",
    "date": "2026-11-09",
    "deadline": "2026-11-20",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1134&str_type=1&tab=1",
-   "first_seen": "2026-11-10",
+   "org": "한국성장금융",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=944",
+   "first_seen": "2026-11-24",
    "is_new": false,
    "is_closed": true,
-   "source_name": "한국성장금융"
+   "source_name": "벤처캐피탈협회"
   },
   {
    "source": "kofia",
@@ -461,7 +500,7 @@
    "date": "2026-10-08",
    "deadline": "",
    "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1124&str_type=1&tab=1",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1124&str_type=1&tab=1",
    "first_seen": "2026-10-08",
    "is_new": false,
    "is_closed": false,
@@ -500,7 +539,7 @@
    "date": "2026-09-23",
    "deadline": "",
    "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1123&str_type=1&tab=1",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1123&str_type=1&tab=1",
    "first_seen": "2026-09-24",
    "is_new": false,
    "is_closed": false,
@@ -591,7 +630,7 @@
    "date": "2026-09-14",
    "deadline": "2026-10-01",
    "org": "한국성장금융",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=899",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=899",
    "first_seen": "2026-09-15",
    "is_new": false,
    "is_closed": true,
@@ -617,7 +656,7 @@
    "date": "2026-09-11",
    "deadline": "2026-09-30",
    "org": "한국벤처투자",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=898",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=898",
    "first_seen": "2026-09-15",
    "is_new": false,
    "is_closed": true,
@@ -710,32 +749,6 @@
    "org": "",
    "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1114&str_type=1&tab=1",
    "first_seen": "2026-08-29",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국성장금융"
-  },
-  {
-   "source": "kgrowth",
-   "id": "1112",
-   "title": "【선정결과】「기술혁신전문펀드 7호(M.AX 산업대전환 혁신)」 위탁운용사 선정 결과",
-   "date": "2026-08-26",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1112&str_type=1&tab=1",
-   "first_seen": "2026-08-27",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국성장금융"
-  },
-  {
-   "source": "kgrowth",
-   "id": "1111",
-   "title": "【선정결과】「무공해차 인프라펀드」위탁운용사 서류심사 결과",
-   "date": "2026-08-25",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1111&str_type=1&tab=1",
-   "first_seen": "2026-08-26",
    "is_new": false,
    "is_closed": false,
    "source_name": "한국성장금융"
@@ -949,19 +962,6 @@
    "source_name": "신한벤처투자"
   },
   {
-   "source": "kvca",
-   "id": "871",
-   "title": "『2026년 농림수산식품모태펀드 3차 추가 출자사업 계획(농식품투자 계정) 』공고",
-   "date": "2026-07-10",
-   "deadline": "2026-08-03",
-   "org": "농업정책보험금융원",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=871",
-   "first_seen": "2026-07-15",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "벤처캐피탈협회"
-  },
-  {
    "source": "ktcu",
    "id": "61383",
    "title": "2026년 한국교직원공제회 VC 블라인드 펀드 위탁운용사 선정 공고",
@@ -999,19 +999,6 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "KIF(한국IT펀드)"
-  },
-  {
-   "source": "kvca",
-   "id": "870",
-   "title": "「기술혁신전문펀드 7호」1차 (M.AX 산업대전환 혁신, 프로젝트펀드) 위탁운용사 선정계획 공고",
-   "date": "2026-06-30",
-   "deadline": "2026-07-24",
-   "org": "한국성장금융",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=870",
-   "first_seen": "2026-07-14",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "벤처캐피탈협회"
   },
   {
    "source": "nps",
@@ -1118,19 +1105,6 @@
    "source_name": "교직원공제회"
   },
   {
-   "source": "kfcc",
-   "id": "436",
-   "title": "2025년 새마을금고중앙회 위탁펀드형 대체투자 운용사 선정 공고",
-   "date": "2025-04-30",
-   "deadline": "2025-05-14",
-   "org": "",
-   "url": "https://www.kfcc.co.kr/mgNotice/mgNoticeDetail.do?no=436",
-   "first_seen": "2026-06-29",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "새마을금고중앙회"
-  },
-  {
    "source": "ktcu",
    "id": "57104",
    "title": "2025년 한국교직원공제회 블라인드 PEF 위탁운용사 선정 공고",
@@ -1142,19 +1116,6 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "교직원공제회"
-  },
-  {
-   "source": "kfcc",
-   "id": "432",
-   "title": "2025년 새마을금고중앙회 국내지분증권 간접투자운용사 군 선정 공고문",
-   "date": "2025-03-12",
-   "deadline": "2025-03-20",
-   "org": "",
-   "url": "https://www.kfcc.co.kr/mgNotice/mgNoticeDetail.do?no=432",
-   "first_seen": "2026-06-29",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "새마을금고중앙회"
   },
   {
    "source": "nps",
