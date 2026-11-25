@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-24 15:59 KST",
-  "today": "2026-11-24",
+  "generated_at": "2026-11-25 14:33 KST",
+  "today": "2026-11-25",
   "new_days": 3,
   "total": 80,
-  "new_count": 3,
+  "new_count": 2,
   "closed_count": 15,
   "sources": [
    {
@@ -115,19 +115,6 @@
    "is_new": true,
    "is_closed": false,
    "source_name": "벤처캐피탈협회"
-  },
-  {
-   "source": "kgrowth",
-   "id": "1140",
-   "title": "【 제출서식】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 선정 제출서류 및 서식",
-   "date": "2026-11-23",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1140&str_type=1&tab=1",
-   "first_seen": "2026-11-24",
-   "is_new": true,
-   "is_closed": false,
-   "source_name": "한국성장금융"
   },
   {
    "source": "kvic",
@@ -500,7 +487,7 @@
    "date": "2026-10-08",
    "deadline": "",
    "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1124&str_type=1&tab=1",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1124&str_type=1&tab=1",
    "first_seen": "2026-10-08",
    "is_new": false,
    "is_closed": false,
@@ -749,6 +736,19 @@
    "org": "",
    "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1114&str_type=1&tab=1",
    "first_seen": "2026-08-29",
+   "is_new": false,
+   "is_closed": false,
+   "source_name": "한국성장금융"
+  },
+  {
+   "source": "kgrowth",
+   "id": "1112",
+   "title": "【선정결과】「기술혁신전문펀드 7호(M.AX 산업대전환 혁신)」 위탁운용사 선정 결과",
+   "date": "2026-08-26",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1112&str_type=1&tab=1",
+   "first_seen": "2026-08-27",
    "is_new": false,
    "is_closed": false,
    "source_name": "한국성장금융"
