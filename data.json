@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-25 14:33 KST",
-  "today": "2026-11-25",
+  "generated_at": "2026-11-26 14:15 KST",
+  "today": "2026-11-26",
   "new_days": 3,
   "total": 80,
   "new_count": 2,
@@ -35,8 +35,8 @@
     "code": "kfcc",
     "name": "새마을금고중앙회",
     "count": 0,
-    "ok": true,
-    "error": "",
+    "ok": false,
+    "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.kfcc.co.kr",
     "carried": 0
    },
    {
