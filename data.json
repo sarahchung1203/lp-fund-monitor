@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-30 13:22 KST",
-  "today": "2026-11-30",
+  "generated_at": "2026-12-01 20:58 KST",
+  "today": "2026-12-01",
   "new_days": 3,
   "total": 80,
-  "new_count": 2,
+  "new_count": 0,
   "closed_count": 15,
   "sources": [
    {
@@ -99,7 +99,7 @@
    "org": "",
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5248",
    "first_seen": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "한국벤처투자(모태펀드)"
   },
@@ -112,7 +112,7 @@
    "org": "",
    "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1142&str_type=1&tab=1",
    "first_seen": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "한국성장금융"
   },
