@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-03 03:21 KST",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04 07:11 KST",
+  "today": "2026-12-04",
   "new_days": 3,
   "total": 80,
-  "new_count": 1,
+  "new_count": 3,
   "closed_count": 15,
   "sources": [
    {
@@ -90,6 +90,32 @@
   ]
  },
  "items": [
+  {
+   "source": "kvic",
+   "id": "5253",
+   "title": "지역모펀드(경북·전남 지역혁신, 경북-포스코 혁신성장, 충남 기업성장 벤처펀드) 2026년 출자사업 선정 결과",
+   "date": "2026-12-03",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5253",
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국벤처투자(모태펀드)"
+  },
+  {
+   "source": "kgrowth",
+   "id": "1143",
+   "title": "【접수현황】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 접수 현황",
+   "date": "2026-12-03",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1143&str_type=1&tab=1",
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국성장금융"
+  },
   {
    "source": "kvca",
    "id": "950",
@@ -403,19 +429,6 @@
    "source_name": "벤처캐피탈협회"
   },
   {
-   "source": "kvic",
-   "id": "5213",
-   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 질의응답 게시의 건",
-   "date": "2026-10-28",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5213",
-   "first_seen": "2026-10-29",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국벤처투자(모태펀드)"
-  },
-  {
    "source": "kgrowth",
    "id": "1132",
    "title": "【선정결과】「IBK 생산적금융펀드 1호」일반매칭 위탁운용사 서류심사 결과",
@@ -500,7 +513,7 @@
    "date": "2026-10-08",
    "deadline": "",
    "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1125&str_type=1&tab=1",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1125&str_type=1&tab=1",
    "first_seen": "2026-10-08",
    "is_new": false,
    "is_closed": false,
@@ -752,19 +765,6 @@
    "is_new": false,
    "is_closed": true,
    "source_name": "벤처캐피탈협회"
-  },
-  {
-   "source": "kgrowth",
-   "id": "1114",
-   "title": "【선정결과】「K-컬처 밸류업 펀드」 위탁운용사 서류심사 결과",
-   "date": "2026-08-28",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1114&str_type=1&tab=1",
-   "first_seen": "2026-08-29",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국성장금융"
   },
   {
    "source": "kvca",
