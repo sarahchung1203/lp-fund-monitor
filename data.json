@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-04 20:35 KST",
-  "today": "2026-12-04",
+  "generated_at": "2026-12-05 13:34 KST",
+  "today": "2026-12-05",
   "new_days": 3,
   "total": 80,
   "new_count": 4,
-  "closed_count": 15,
+  "closed_count": 16,
   "sources": [
    {
     "code": "kvic",
@@ -204,7 +204,7 @@
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=949",
    "first_seen": "2026-11-24",
    "is_new": false,
-   "is_closed": false,
+   "is_closed": true,
    "source_name": "벤처캐피탈협회"
   },
   {
