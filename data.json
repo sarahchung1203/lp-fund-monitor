@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-05 13:34 KST",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-06 13:07 KST",
+  "today": "2026-12-06",
   "new_days": 3,
   "total": 80,
-  "new_count": 4,
+  "new_count": 3,
   "closed_count": 16,
   "sources": [
    {
@@ -138,7 +138,7 @@
    "org": "대전투자금융",
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=950",
    "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "벤처캐피탈협회"
   },
