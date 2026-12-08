@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-07 13:23 KST",
-  "today": "2026-12-07",
+  "generated_at": "2026-12-08 17:23 KST",
+  "today": "2026-12-08",
   "new_days": 3,
   "total": 79,
   "new_count": 1,
-  "closed_count": 15,
+  "closed_count": 16,
   "sources": [
    {
     "code": "kvic",
@@ -91,6 +91,19 @@
  },
  "items": [
   {
+   "source": "kgrowth",
+   "id": "1144",
+   "title": "【선정공고】「IBK 국민성장펀드 1호​」초장기기술투자펀드 매칭사업 위탁운용사 선정계획 공고",
+   "date": "2026-12-07",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1144&str_type=1&tab=1",
+   "first_seen": "2026-12-08",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국성장금융"
+  },
+  {
    "source": "kvca",
    "id": "951",
    "title": "「2026 IBK 혁신펀드」출자사업 위탁운용사 선정계획 공고",
@@ -99,7 +112,7 @@
    "org": "IBK기업은행",
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=951",
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "벤처캐피탈협회"
   },
@@ -243,7 +256,7 @@
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=948",
    "first_seen": "2026-11-20",
    "is_new": false,
-   "is_closed": false,
+   "is_closed": true,
    "source_name": "벤처캐피탈협회"
   },
   {
@@ -513,7 +526,7 @@
    "date": "2026-10-12",
    "deadline": "",
    "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1126&str_type=1&tab=1",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1126&str_type=1&tab=1",
    "first_seen": "2026-10-13",
    "is_new": false,
    "is_closed": false,
@@ -710,19 +723,6 @@
    "org": "",
    "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1117&str_type=1&tab=1",
    "first_seen": "2026-09-10",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국성장금융"
-  },
-  {
-   "source": "kgrowth",
-   "id": "1116",
-   "title": "【선정결과】「2026년 국민성장펀드(국민참여형) 2차」위탁운용사 선정 결과",
-   "date": "2026-09-08",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1116&str_type=1&tab=1",
-   "first_seen": "2026-09-09",
    "is_new": false,
    "is_closed": false,
    "source_name": "한국성장금융"
