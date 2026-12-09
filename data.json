@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-08 17:23 KST",
-  "today": "2026-12-08",
+  "generated_at": "2026-12-09 16:46 KST",
+  "today": "2026-12-09",
   "new_days": 3,
-  "total": 79,
-  "new_count": 1,
-  "closed_count": 16,
+  "total": 80,
+  "new_count": 2,
+  "closed_count": 17,
   "sources": [
    {
     "code": "kvic",
@@ -34,7 +34,7 @@
    {
     "code": "kfcc",
     "name": "새마을금고중앙회",
-    "count": 0,
+    "count": 1,
     "ok": true,
     "error": "",
     "carried": 0
@@ -90,6 +90,19 @@
   ]
  },
  "items": [
+  {
+   "source": "kvic",
+   "id": "5261",
+   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 서류심사 결과",
+   "date": "2026-12-09",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5261",
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국벤처투자(모태펀드)"
+  },
   {
    "source": "kgrowth",
    "id": "1144",
@@ -427,19 +440,6 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "금융투자협회(KOFIA)"
-  },
-  {
-   "source": "kvic",
-   "id": "5217",
-   "title": "한국모태펀드(관광, 스포츠) 2026년 9월 수시 출자사업 선정 결과",
-   "date": "2026-10-30",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5217",
-   "first_seen": "2026-10-31",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국벤처투자(모태펀드)"
   },
   {
    "source": "kvca",
@@ -1090,6 +1090,19 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "교직원공제회"
+  },
+  {
+   "source": "kfcc",
+   "id": "436",
+   "title": "2025년 새마을금고중앙회 위탁펀드형 대체투자 운용사 선정 공고",
+   "date": "2025-04-30",
+   "deadline": "2025-05-14",
+   "org": "",
+   "url": "https://www.kfcc.co.kr/mgNotice/mgNoticeDetail.do?no=436",
+   "first_seen": "2026-06-29",
+   "is_new": false,
+   "is_closed": true,
+   "source_name": "새마을금고중앙회"
   },
   {
    "source": "ktcu",
