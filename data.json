@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-09 16:46 KST",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-10 20:22 KST",
+  "today": "2026-12-10",
   "new_days": 3,
   "total": 80,
-  "new_count": 2,
-  "closed_count": 17,
+  "new_count": 3,
+  "closed_count": 15,
   "sources": [
    {
     "code": "kvic",
@@ -34,7 +34,7 @@
    {
     "code": "kfcc",
     "name": "새마을금고중앙회",
-    "count": 1,
+    "count": 0,
     "ok": true,
     "error": "",
     "carried": 0
@@ -43,9 +43,9 @@
     "code": "shinhan",
     "name": "신한벤처투자",
     "count": 10,
-    "ok": true,
-    "error": "",
-    "carried": 0
+    "ok": false,
+    "error": "422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.sh",
+    "carried": 10
    },
    {
     "code": "kofia",
@@ -90,6 +90,19 @@
   ]
  },
  "items": [
+  {
+   "source": "kvca",
+   "id": "953",
+   "title": "[여수시] 「여수미래펀드 1호」 업무집행조합원(운용사) 모집 공",
+   "date": "2026-12-10",
+   "deadline": "2026-12-30",
+   "org": "여수시",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=953",
+   "first_seen": "2026-12-10",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "벤처캐피탈협회"
+  },
   {
    "source": "kvic",
    "id": "5261",
@@ -500,7 +513,7 @@
    "date": "2026-10-23",
    "deadline": "2026-11-06",
    "org": "인천테크노파크",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=943",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=943",
    "first_seen": "2026-10-31",
    "is_new": false,
    "is_closed": true,
@@ -768,19 +781,6 @@
   },
   {
    "source": "kvca",
-   "id": "893",
-   "title": "’26년 군인공제회 국내 PE·VC 블라인드 펀드 선정계획 공고",
-   "date": "2026-08-31",
-   "deadline": "2026-08-14",
-   "org": "군인공제회",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=893",
-   "first_seen": "2026-08-05",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "벤처캐피탈협회"
-  },
-  {
-   "source": "kvca",
    "id": "896",
    "title": "[과학기술인공제회] 2026년 국내 PE·VC 블라인드 펀드 선정 공고",
    "date": "2026-08-14",
@@ -856,6 +856,19 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "신한벤처투자"
+  },
+  {
+   "source": "mmaa",
+   "id": "731490",
+   "title": "’26년 군인공제회 국내 PE·VC 블라인드 펀드 선정계획 공고",
+   "date": "2026-07-31",
+   "deadline": "",
+   "org": "군인공제회",
+   "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&page=1&id=731490",
+   "first_seen": "2026-08-01",
+   "is_new": false,
+   "is_closed": false,
+   "source_name": "군인공제회"
   },
   {
    "source": "shinhan",
@@ -1090,19 +1103,6 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "교직원공제회"
-  },
-  {
-   "source": "kfcc",
-   "id": "436",
-   "title": "2025년 새마을금고중앙회 위탁펀드형 대체투자 운용사 선정 공고",
-   "date": "2025-04-30",
-   "deadline": "2025-05-14",
-   "org": "",
-   "url": "https://www.kfcc.co.kr/mgNotice/mgNoticeDetail.do?no=436",
-   "first_seen": "2026-06-29",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "새마을금고중앙회"
   },
   {
    "source": "ktcu",
