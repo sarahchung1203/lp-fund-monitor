@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-10 20:22 KST",
-  "today": "2026-12-10",
+  "generated_at": "2026-12-11 21:10 KST",
+  "today": "2026-12-11",
   "new_days": 3,
   "total": 80,
-  "new_count": 3,
+  "new_count": 2,
   "closed_count": 15,
   "sources": [
    {
@@ -125,7 +125,7 @@
    "org": "",
    "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1144&str_type=1&tab=1",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "한국성장금융"
   },
