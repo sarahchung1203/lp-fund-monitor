@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-12 21:23 KST",
-  "today": "2026-12-12",
+  "generated_at": "2026-12-13 19:07 KST",
+  "today": "2026-12-13",
   "new_days": 3,
   "total": 80,
-  "new_count": 2,
+  "new_count": 1,
   "closed_count": 15,
   "sources": [
    {
@@ -112,7 +112,7 @@
    "org": "",
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5261",
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "한국벤처투자(모태펀드)"
   },
