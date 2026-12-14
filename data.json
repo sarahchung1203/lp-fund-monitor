@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-13 19:07 KST",
-  "today": "2026-12-13",
+  "generated_at": "2026-12-14 19:53 KST",
+  "today": "2026-12-14",
   "new_days": 3,
-  "total": 80,
+  "total": 75,
   "new_count": 1,
-  "closed_count": 15,
+  "closed_count": 14,
   "sources": [
    {
     "code": "kvic",
@@ -34,7 +34,7 @@
    {
     "code": "kfcc",
     "name": "새마을금고중앙회",
-    "count": 0,
+    "count": 1,
     "ok": true,
     "error": "",
     "carried": 0
@@ -74,7 +74,7 @@
    {
     "code": "ktcu",
     "name": "교직원공제회",
-    "count": 5,
+    "count": 0,
     "ok": true,
     "error": "",
     "carried": 0
@@ -91,6 +91,19 @@
  },
  "items": [
   {
+   "source": "kgrowth",
+   "id": "1145",
+   "title": "【선정결과】(재공고)「성장사다리펀드2」 2026년(3차년도) 위탁운용사 선정 결과",
+   "date": "2026-12-14",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1145&str_type=1&tab=1",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국성장금융"
+  },
+  {
    "source": "kvca",
    "id": "953",
    "title": "[여수시] 「여수미래펀드 1호」 업무집행조합원(운용사) 모집 공",
@@ -99,7 +112,7 @@
    "org": "여수시",
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=953",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "is_closed": false,
    "source_name": "벤처캐피탈협회"
   },
@@ -117,17 +130,30 @@
    "source_name": "한국벤처투자(모태펀드)"
   },
   {
-   "source": "kgrowth",
-   "id": "1144",
-   "title": "【선정공고】「IBK 국민성장펀드 1호​」초장기기술투자펀드 매칭사업 위탁운용사 선정계획 공고",
-   "date": "2026-12-07",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1144&str_type=1&tab=1",
-   "first_seen": "2026-12-08",
+   "source": "kvca",
+   "id": "969",
+   "title": "농림수산식품모태펀드 '26년 6차 추가 출자사업(농식품 계정) 공고",
+   "date": "2026-12-08",
+   "deadline": "2026-12-16",
+   "org": "농업정책보험금융원",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=969",
+   "first_seen": "2026-12-14",
    "is_new": false,
    "is_closed": false,
-   "source_name": "한국성장금융"
+   "source_name": "벤처캐피탈협회"
+  },
+  {
+   "source": "kvca",
+   "id": "954",
+   "title": "「IBK 국민성장펀드 1호​」초장기기술투자펀드 매칭사업 위탁운용사 선정계획 공고",
+   "date": "2026-12-07",
+   "deadline": "2026-12-18",
+   "org": "한국성장금융",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=954",
+   "first_seen": "2026-12-14",
+   "is_new": false,
+   "is_closed": false,
+   "source_name": "벤처캐피탈협회"
   },
   {
    "source": "kvca",
@@ -331,7 +357,7 @@
    "date": "2026-11-11",
    "deadline": "2026-12-02",
    "org": "한국성장금융",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=945",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=945",
    "first_seen": "2026-11-13",
    "is_new": false,
    "is_closed": true,
@@ -396,7 +422,7 @@
    "date": "2026-11-09",
    "deadline": "2026-11-20",
    "org": "한국성장금융",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=944",
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=944",
    "first_seen": "2026-11-24",
    "is_new": false,
    "is_closed": true,
@@ -487,7 +513,7 @@
    "date": "2026-10-26",
    "deadline": "",
    "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1129&str_type=1&tab=1",
+   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1129&str_type=1&tab=1",
    "first_seen": "2026-10-27",
    "is_new": false,
    "is_closed": false,
@@ -728,19 +754,6 @@
    "source_name": "벤처캐피탈협회"
   },
   {
-   "source": "kgrowth",
-   "id": "1117",
-   "title": "【선정결과】「무공해차 인프라펀드」위탁운용사 선정 결과",
-   "date": "2026-09-09",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kgrowth.or.kr/notice_view.asp?page=2&search_colume=&search_text=&idx=1117&str_type=1&tab=1",
-   "first_seen": "2026-09-10",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국성장금융"
-  },
-  {
    "source": "kvca",
    "id": "897",
    "title": "하나 모두 성장 K-미래전략산업 벤처 모펀드 2026 (2차 출자사업)",
@@ -752,19 +765,6 @@
    "is_new": false,
    "is_closed": true,
    "source_name": "벤처캐피탈협회"
-  },
-  {
-   "source": "ktcu",
-   "id": "61742",
-   "title": "2026년 한국교직원공제회 블라인드 PEF 위탁운용사 선정 공고",
-   "date": "2026-09-04",
-   "deadline": "",
-   "org": "교직원공제회",
-   "url": "https://www.ktcu.or.kr/PPW-CSB-000101/61742",
-   "first_seen": "2026-09-04",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "교직원공제회"
   },
   {
    "source": "kif",
@@ -817,32 +817,6 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "KIF(한국IT펀드)"
-  },
-  {
-   "source": "kvca",
-   "id": "895",
-   "title": "신한벤처 넥서스 모펀드 1호 2026년 하반기 출자사업 공고",
-   "date": "2026-08-10",
-   "deadline": "2026-08-21",
-   "org": "신한벤처투자",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=895",
-   "first_seen": "2026-08-11",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "벤처캐피탈협회"
-  },
-  {
-   "source": "kvca",
-   "id": "894",
-   "title": "2026년 고용보험기금 대체투자상품(PEF, VC) 선정 공고",
-   "date": "2026-08-07",
-   "deadline": "2026-08-20",
-   "org": "미래에셋증권",
-   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=2&po_no=894",
-   "first_seen": "2026-08-08",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "벤처캐피탈협회"
   },
   {
    "source": "shinhan",
@@ -962,19 +936,6 @@
    "source_name": "신한벤처투자"
   },
   {
-   "source": "ktcu",
-   "id": "61383",
-   "title": "2026년 한국교직원공제회 VC 블라인드 펀드 위탁운용사 선정 공고",
-   "date": "2026-07-07",
-   "deadline": "",
-   "org": "교직원공제회",
-   "url": "https://www.ktcu.or.kr/PPW-CSB-000101/61383",
-   "first_seen": "2026-07-07",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "교직원공제회"
-  },
-  {
    "source": "shinhan",
    "id": "206",
    "title": "국민성장펀드(간접투자분야) 정책성펀드 2026년 2차 위탁운용사 선정 서류심사 결과",
@@ -1053,19 +1014,6 @@
    "source_name": "국민연금(기금운용)"
   },
   {
-   "source": "ktcu",
-   "id": "57882",
-   "title": "권역별 골프장 투자사업 위탁운용사 선정 공고문",
-   "date": "2025-07-02",
-   "deadline": "",
-   "org": "교직원공제회",
-   "url": "https://www.ktcu.or.kr/PPW-CSB-000101/57882",
-   "first_seen": "2026-06-29",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "교직원공제회"
-  },
-  {
    "source": "kgrowth",
    "id": "936",
    "title": "【기타】혁신 프리미어 1000 투자 희망 기업 관련 안내",
@@ -1092,30 +1040,17 @@
    "source_name": "국민연금(기금운용)"
   },
   {
-   "source": "ktcu",
-   "id": "57425",
-   "title": "2025년 한국교직원공제회 VC 블라인드 펀드 위탁운용사 선정 공고",
-   "date": "2025-05-09",
-   "deadline": "",
-   "org": "교직원공제회",
-   "url": "https://www.ktcu.or.kr/PPW-CSB-000101/57425",
+   "source": "kfcc",
+   "id": "436",
+   "title": "2025년 새마을금고중앙회 위탁펀드형 대체투자 운용사 선정 공고",
+   "date": "2025-04-30",
+   "deadline": "2025-05-14",
+   "org": "",
+   "url": "https://www.kfcc.co.kr/mgNotice/mgNoticeDetail.do?no=436",
    "first_seen": "2026-06-29",
    "is_new": false,
-   "is_closed": false,
-   "source_name": "교직원공제회"
-  },
-  {
-   "source": "ktcu",
-   "id": "57104",
-   "title": "2025년 한국교직원공제회 블라인드 PEF 위탁운용사 선정 공고",
-   "date": "2025-03-21",
-   "deadline": "",
-   "org": "교직원공제회",
-   "url": "https://www.ktcu.or.kr/PPW-CSB-000101/57104",
-   "first_seen": "2026-06-29",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "교직원공제회"
+   "is_closed": true,
+   "source_name": "새마을금고중앙회"
   },
   {
    "source": "nps",
