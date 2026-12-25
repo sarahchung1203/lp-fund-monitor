@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-24 12:32 KST",
-  "today": "2026-12-24",
+  "generated_at": "2026-12-25 12:15 KST",
+  "today": "2026-12-25",
   "new_days": 3,
   "total": 82,
-  "new_count": 4,
+  "new_count": 5,
   "closed_count": 17,
   "sources": [
    {
@@ -90,6 +90,19 @@
   ]
  },
  "items": [
+  {
+   "source": "kvic",
+   "id": "5271",
+   "title": "2026년 상생협력 모펀드 출자사업 접수햔황",
+   "date": "2026-12-24",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5271",
+   "first_seen": "2026-12-25",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국벤처투자(모태펀드)"
+  },
   {
    "source": "kgrowth",
    "id": "1147",
@@ -388,19 +401,6 @@
    "is_new": false,
    "is_closed": true,
    "source_name": "벤처캐피탈협회"
-  },
-  {
-   "source": "kvic",
-   "id": "5241",
-   "title": "2026년 LP 성장펀드(Track 2) 2차 출자사업 선정 결과",
-   "date": "2026-11-19",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5241",
-   "first_seen": "2026-11-20",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국벤처투자(모태펀드)"
   },
   {
    "source": "kvca",
