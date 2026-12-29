@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-28 12:01 KST",
-  "today": "2026-12-28",
+  "generated_at": "2026-12-29 13:47 KST",
+  "today": "2026-12-29",
   "new_days": 3,
-  "total": 83,
-  "new_count": 0,
+  "total": 82,
+  "new_count": 1,
   "closed_count": 18,
   "sources": [
    {
     "code": "kvic",
     "name": "한국벤처투자(모태펀드)",
-    "count": 9,
-    "ok": false,
-    "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.kvic.or.kr",
-    "carried": 9
+    "count": 10,
+    "ok": true,
+    "error": "",
+    "carried": 0
    },
    {
     "code": "kgrowth",
@@ -34,7 +34,7 @@
    {
     "code": "kfcc",
     "name": "새마을금고중앙회",
-    "count": 1,
+    "count": 0,
     "ok": true,
     "error": "",
     "carried": 0
@@ -44,7 +44,7 @@
     "name": "신한벤처투자",
     "count": 10,
     "ok": false,
-    "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.shinhanfun",
+    "error": "422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.sh",
     "carried": 10
    },
    {
@@ -67,9 +67,9 @@
     "code": "mmaa",
     "name": "군인공제회",
     "count": 2,
-    "ok": false,
-    "error": "군인공제회 접근 실패 [HTTPError: 401 Client Error: Unauthorized for url: https://r.jina.a",
-    "carried": 2
+    "ok": true,
+    "error": "",
+    "carried": 0
    },
    {
     "code": "ktcu",
@@ -93,13 +93,13 @@
   {
    "source": "kvic",
    "id": "5271",
-   "title": "2026년 상생협력 모펀드 출자사업 접수햔황",
-   "date": "2026-12-24",
+   "title": "2026년 상생협력 모펀드 출자사업 접수현황",
+   "date": "2026-12-28",
    "deadline": "",
    "org": "",
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5271",
    "first_seen": "2026-12-25",
-   "is_new": false,
+   "is_new": true,
    "is_closed": false,
    "source_name": "한국벤처투자(모태펀드)"
   },
@@ -256,7 +256,7 @@
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=951",
    "first_seen": "2026-12-04",
    "is_new": false,
-   "is_closed": false,
+   "is_closed": true,
    "source_name": "벤처캐피탈협회"
   },
   {
@@ -1129,19 +1129,6 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "교직원공제회"
-  },
-  {
-   "source": "kfcc",
-   "id": "436",
-   "title": "2025년 새마을금고중앙회 위탁펀드형 대체투자 운용사 선정 공고",
-   "date": "2025-04-30",
-   "deadline": "2025-05-14",
-   "org": "",
-   "url": "https://www.kfcc.co.kr/mgNotice/mgNoticeDetail.do?no=436",
-   "first_seen": "2026-06-29",
-   "is_new": false,
-   "is_closed": true,
-   "source_name": "새마을금고중앙회"
   },
   {
    "source": "ktcu",
