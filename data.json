@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2027-01-01 12:53 KST",
-  "today": "2027-01-01",
+  "generated_at": "2027-01-02 12:33 KST",
+  "today": "2027-01-02",
   "new_days": 3,
   "total": 83,
-  "new_count": 2,
+  "new_count": 4,
   "closed_count": 20,
   "sources": [
    {
     "code": "kvic",
     "name": "한국벤처투자(모태펀드)",
     "count": 10,
-    "ok": false,
-    "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.kvic.or.kr",
-    "carried": 10
+    "ok": true,
+    "error": "",
+    "carried": 0
    },
    {
     "code": "kgrowth",
@@ -35,16 +35,16 @@
     "code": "kfcc",
     "name": "새마을금고중앙회",
     "count": 1,
-    "ok": true,
-    "error": "",
-    "carried": 0
+    "ok": false,
+    "error": "422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.kf",
+    "carried": 1
    },
    {
     "code": "shinhan",
     "name": "신한벤처투자",
     "count": 10,
     "ok": false,
-    "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.shinhanfun",
+    "error": "422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.sh",
     "carried": 10
    },
    {
@@ -67,9 +67,9 @@
     "code": "mmaa",
     "name": "군인공제회",
     "count": 1,
-    "ok": false,
-    "error": "군인공제회 접근 실패 [HTTPError: 401 Client Error: Unauthorized for url: https://r.jina.a",
-    "carried": 1
+    "ok": true,
+    "error": "",
+    "carried": 0
    },
    {
     "code": "ktcu",
@@ -90,6 +90,32 @@
   ]
  },
  "items": [
+  {
+   "source": "kvic",
+   "id": "5289",
+   "title": "지역모펀드(울산, 대전, 전북, 대구경북, 전남광주) 2026년 1차 출자사업 계획 공고",
+   "date": "2026-12-31",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5289",
+   "first_seen": "2027-01-02",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국벤처투자(모태펀드)"
+  },
+  {
+   "source": "kvic",
+   "id": "5277",
+   "title": "모태펀드(과기정통부) 2026년 12월 수시 출자사업 계획 공고",
+   "date": "2026-12-31",
+   "deadline": "",
+   "org": "",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5277",
+   "first_seen": "2027-01-02",
+   "is_new": true,
+   "is_closed": false,
+   "source_name": "한국벤처투자(모태펀드)"
+  },
   {
    "source": "kgrowth",
    "id": "1149",
@@ -325,19 +351,6 @@
    "source_name": "벤처캐피탈협회"
   },
   {
-   "source": "kvic",
-   "id": "5248",
-   "title": "상생협력 모펀드 출자사업 질의응답 게시의 건",
-   "date": "2026-11-27",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5248",
-   "first_seen": "2026-11-28",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국벤처투자(모태펀드)"
-  },
-  {
    "source": "kgrowth",
    "id": "1142",
    "title": "【선정결과】「IBK 생산적금융펀드 1호」일반매칭 위탁운용사 선정 결과",
@@ -349,19 +362,6 @@
    "is_new": false,
    "is_closed": false,
    "source_name": "한국성장금융"
-  },
-  {
-   "source": "kvic",
-   "id": "5246",
-   "title": "2026년 해외VC 글로벌 펀드 출자사업 (3차) 최종 선정결과",
-   "date": "2026-11-26",
-   "deadline": "",
-   "org": "",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5246",
-   "first_seen": "2026-11-27",
-   "is_new": false,
-   "is_closed": false,
-   "source_name": "한국벤처투자(모태펀드)"
   },
   {
    "source": "kgrowth",
